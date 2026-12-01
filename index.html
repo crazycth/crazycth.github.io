@@ -257,6 +257,19 @@
             img {
               border-radius: 15px;
             }
+
+            .visitor-map {
+              max-width: 280px;
+              margin: 12px auto 16px;
+            }
+
+            .visitor-map img,
+            .visitor-map svg,
+            .visitor-map canvas,
+            .visitor-map iframe {
+              max-width: 100%;
+              height: auto;
+            }
           </style>
       
           <table
@@ -546,10 +559,11 @@
         </td>
       </tr>
 
-      <h2 style="CLEAR: both;"></h2>
-      <script type="text/javascript" id="mapmyvisitors"
-      src="//mapmyvisitors.com/map.js?d=FUDiYXvnkHddnUxgAymEP6go5UmbfybkDEetwGD6Lkk&cl=ffffff&w=a"></script>
-
   </table>
+
+  <div class="visitor-map">
+    <script type="text/javascript" id="mapmyvisitors"
+    src="//mapmyvisitors.com/map.js?d=FUDiYXvnkHddnUxgAymEP6go5UmbfybkDEetwGD6Lkk&cl=ffffff&w=a"></script>
+  </div>
 </body>
 </html>
